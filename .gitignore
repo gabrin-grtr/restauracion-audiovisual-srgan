@@ -1,0 +1,17 @@
+# Datos locales, videos, parches y pesos entrenados
+SRGAN/
+*.h5
+*.keras
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.webm
+*.wav
+*.png
+
+# Entorno Python y Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
